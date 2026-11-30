@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:08:41.715366+00:00",
+  "updated_at": "2026-11-30T12:09:37.299511+00:00",
   "repos": [
     {
       "id": 1287307543,
@@ -70,13 +70,13 @@
       "deployments_url": "https://api.github.com/repos/changhexuefei/changhexuefei/deployments",
       "created_at": "2026-07-02T15:07:32Z",
       "updated_at": "2026-11-12T16:07:34Z",
-      "pushed_at": "2026-11-29T20:27:35Z",
+      "pushed_at": "2026-11-30T08:09:48Z",
       "git_url": "git://github.com/changhexuefei/changhexuefei.git",
       "ssh_url": "git@github.com:changhexuefei/changhexuefei.git",
       "clone_url": "https://github.com/changhexuefei/changhexuefei.git",
       "svn_url": "https://github.com/changhexuefei/changhexuefei",
       "homepage": null,
-      "size": 314,
+      "size": 315,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "Python",
@@ -180,13 +180,13 @@
       "deployments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/deployments",
       "created_at": "2017-12-08T03:05:21Z",
       "updated_at": "2026-11-12T12:36:01Z",
-      "pushed_at": "2026-11-30T00:34:24Z",
+      "pushed_at": "2026-11-30T09:20:15Z",
       "git_url": "git://github.com/changhexuefei/changhexuefei.github.io.git",
       "ssh_url": "git@github.com:changhexuefei/changhexuefei.github.io.git",
       "clone_url": "https://github.com/changhexuefei/changhexuefei.github.io.git",
       "svn_url": "https://github.com/changhexuefei/changhexuefei.github.io",
       "homepage": "https://changhexuefei.github.io/",
-      "size": 685,
+      "size": 726,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -681,6 +681,88 @@
     }
   ],
   "commits": [
+    {
+      "sha": "d78f932f698917a4830fdbb790ac74ec7e721b1e",
+      "node_id": "C_kwDOTLrBF9oAKGQ3OGY5MzJmNjk4OTE3YTQ4MzBmZGJiNzkwYWM3NGVjN2U3MjFiMWU",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T08:09:47Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T08:09:47Z"
+        },
+        "message": "Update dynamic profile content",
+        "tree": {
+          "sha": "2f399e3be141777cc74d3bddd5ff8795e6c48ed2",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei/git/trees/2f399e3be141777cc74d3bddd5ff8795e6c48ed2"
+        },
+        "url": "https://api.github.com/repos/changhexuefei/changhexuefei/git/commits/d78f932f698917a4830fdbb790ac74ec7e721b1e",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/d78f932f698917a4830fdbb790ac74ec7e721b1e",
+      "html_url": "https://github.com/changhexuefei/changhexuefei/commit/d78f932f698917a4830fdbb790ac74ec7e721b1e",
+      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/d78f932f698917a4830fdbb790ac74ec7e721b1e/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "cc917834fc655d79fba341eb5970f8e811996ca6",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/cc917834fc655d79fba341eb5970f8e811996ca6",
+          "html_url": "https://github.com/changhexuefei/changhexuefei/commit/cc917834fc655d79fba341eb5970f8e811996ca6"
+        }
+      ]
+    },
     {
       "sha": "cc917834fc655d79fba341eb5970f8e811996ca6",
       "node_id": "C_kwDOTLrBF9oAKGNjOTE3ODM0ZmM2NTVkNzlmYmEzNDFlYjU5NzBmOGU4MTE5OTZjYTY",
@@ -2814,25 +2896,25 @@
       ]
     },
     {
-      "sha": "d7d79c35f073912e71e8df38e6b3767fe64e22c6",
-      "node_id": "C_kwDOTLrBF9oAKGQ3ZDc5YzM1ZjA3MzkxMmU3MWU4ZGYzOGU2YjM3NjdmZTY0ZTIyYzY",
+      "sha": "8c50f90131cee008395c2aaaef4b57aa1ac9d64e",
+      "node_id": "C_kwDOBsRANNoAKDhjNTBmOTAxMzFjZWUwMDgzOTVjMmFhYWVmNGI1N2FhMWFjOWQ2NGU",
       "commit": {
         "author": {
           "name": "github-actions[bot]",
           "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-16T06:20:53Z"
+          "date": "2026-11-30T09:20:14Z"
         },
         "committer": {
           "name": "github-actions[bot]",
           "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-16T06:20:53Z"
+          "date": "2026-11-30T09:20:14Z"
         },
-        "message": "Update dynamic profile content",
+        "message": "docs: publish weekly GitHub article",
         "tree": {
-          "sha": "77ea4379dd12250cc553d477f9efb14f767a11ec",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei/git/trees/77ea4379dd12250cc553d477f9efb14f767a11ec"
+          "sha": "48798479ccdf6745f45a36d714c45497d1be1f0b",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/48798479ccdf6745f45a36d714c45497d1be1f0b"
         },
-        "url": "https://api.github.com/repos/changhexuefei/changhexuefei/git/commits/d7d79c35f073912e71e8df38e6b3767fe64e22c6",
+        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/8c50f90131cee008395c2aaaef4b57aa1ac9d64e",
         "comment_count": 0,
         "verification": {
           "verified": false,
@@ -2842,9 +2924,9 @@
           "verified_at": null
         }
       },
-      "url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/d7d79c35f073912e71e8df38e6b3767fe64e22c6",
-      "html_url": "https://github.com/changhexuefei/changhexuefei/commit/d7d79c35f073912e71e8df38e6b3767fe64e22c6",
-      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/d7d79c35f073912e71e8df38e6b3767fe64e22c6/comments",
+      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/8c50f90131cee008395c2aaaef4b57aa1ac9d64e",
+      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/8c50f90131cee008395c2aaaef4b57aa1ac9d64e",
+      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/8c50f90131cee008395c2aaaef4b57aa1ac9d64e/comments",
       "author": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -2889,9 +2971,255 @@
       },
       "parents": [
         {
-          "sha": "4fb41a9f783a481f3ead9fb9cfc1b27a41b6d761",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei/commits/4fb41a9f783a481f3ead9fb9cfc1b27a41b6d761",
-          "html_url": "https://github.com/changhexuefei/changhexuefei/commit/4fb41a9f783a481f3ead9fb9cfc1b27a41b6d761"
+          "sha": "ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1"
+        }
+      ]
+    },
+    {
+      "sha": "ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+      "node_id": "C_kwDOBsRANNoAKGVmOWNiMmFkMDYwOGExY2EyZjI0ZjljNDBhOGY5NTZiZTRhNWYwYTE",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T09:18:03Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T09:18:03Z"
+        },
+        "message": "chore: refresh language ecosystem updates",
+        "tree": {
+          "sha": "7361b8578d2b2ff2fdb914519ea475797b9899cb",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/7361b8578d2b2ff2fdb914519ea475797b9899cb"
+        },
+        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1",
+      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/ef9cb2ad0608a1ca2f24f9c40a8f956be4a5f0a1/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "3b6c3329464b842dfd951aacfa8d6d66156ce035",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/3b6c3329464b842dfd951aacfa8d6d66156ce035",
+          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/3b6c3329464b842dfd951aacfa8d6d66156ce035"
+        }
+      ]
+    },
+    {
+      "sha": "3b6c3329464b842dfd951aacfa8d6d66156ce035",
+      "node_id": "C_kwDOBsRANNoAKDNiNmMzMzI5NDY0Yjg0MmRmZDk1MWFhY2ZhOGQ2ZDY2MTU2Y2UwMzU",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T02:30:32Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T02:30:32Z"
+        },
+        "message": "chore: refresh AI frontier updates",
+        "tree": {
+          "sha": "4b61f5d700885c23e44b48be4b6e0d9ad394f7e8",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/4b61f5d700885c23e44b48be4b6e0d9ad394f7e8"
+        },
+        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/3b6c3329464b842dfd951aacfa8d6d66156ce035",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/3b6c3329464b842dfd951aacfa8d6d66156ce035",
+      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/3b6c3329464b842dfd951aacfa8d6d66156ce035",
+      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/3b6c3329464b842dfd951aacfa8d6d66156ce035/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "639fb14e989560422146cf0cecb21ffada6055a7",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/639fb14e989560422146cf0cecb21ffada6055a7",
+          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/639fb14e989560422146cf0cecb21ffada6055a7"
+        }
+      ]
+    },
+    {
+      "sha": "639fb14e989560422146cf0cecb21ffada6055a7",
+      "node_id": "C_kwDOBsRANNoAKDYzOWZiMTRlOTg5NTYwNDIyMTQ2Y2YwY2VjYjIxZmZhZGE2MDU1YTc",
+      "commit": {
+        "author": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T02:08:41Z"
+        },
+        "committer": {
+          "name": "github-actions[bot]",
+          "email": "41898282+github-actions[bot]@users.noreply.github.com",
+          "date": "2026-11-30T02:08:41Z"
+        },
+        "message": "chore: refresh GitHub activity data",
+        "tree": {
+          "sha": "3dfa120b871ea3b282b8c37a5ee5b03364c1a4b6",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/3dfa120b871ea3b282b8c37a5ee5b03364c1a4b6"
+        },
+        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/639fb14e989560422146cf0cecb21ffada6055a7",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/639fb14e989560422146cf0cecb21ffada6055a7",
+      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/639fb14e989560422146cf0cecb21ffada6055a7",
+      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/639fb14e989560422146cf0cecb21ffada6055a7/comments",
+      "author": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "github-actions[bot]",
+        "id": 41898282,
+        "node_id": "MDM6Qm90NDE4OTgyODI=",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+        "html_url": "https://github.com/apps/github-actions",
+        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d7eb1be739229a88afea996260a766eb37f33be2",
+          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/d7eb1be739229a88afea996260a766eb37f33be2",
+          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/d7eb1be739229a88afea996260a766eb37f33be2"
         }
       ]
     },
@@ -10764,334 +11092,6 @@
           "sha": "b5ec1cc352aeb6273d93d20c8343c731a19bc763",
           "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/b5ec1cc352aeb6273d93d20c8343c731a19bc763",
           "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/b5ec1cc352aeb6273d93d20c8343c731a19bc763"
-        }
-      ]
-    },
-    {
-      "sha": "b5ec1cc352aeb6273d93d20c8343c731a19bc763",
-      "node_id": "C_kwDOBsRANNoAKGI1ZWMxY2MzNTJhZWI2MjczZDkzZDIwYzgzNDNjNzMxYTE5YmM3NjM",
-      "commit": {
-        "author": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:34:57Z"
-        },
-        "committer": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:34:57Z"
-        },
-        "message": "chore: refresh GitHub activity data",
-        "tree": {
-          "sha": "794c63945abead0fc2d0205423bed85ddc05f727",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/794c63945abead0fc2d0205423bed85ddc05f727"
-        },
-        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/b5ec1cc352aeb6273d93d20c8343c731a19bc763",
-        "comment_count": 0,
-        "verification": {
-          "verified": false,
-          "reason": "unsigned",
-          "signature": null,
-          "payload": null,
-          "verified_at": null
-        }
-      },
-      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/b5ec1cc352aeb6273d93d20c8343c731a19bc763",
-      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/b5ec1cc352aeb6273d93d20c8343c731a19bc763",
-      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/b5ec1cc352aeb6273d93d20c8343c731a19bc763/comments",
-      "author": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "committer": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "parents": [
-        {
-          "sha": "d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/d9c8b9efbd012d3a88825ad0510e045d989f26e3"
-        }
-      ]
-    },
-    {
-      "sha": "d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-      "node_id": "C_kwDOBsRANNoAKGQ5YzhiOWVmYmQwMTJkM2E4ODgyNWFkMDUxMGUwNDVkOTg5ZjI2ZTM",
-      "commit": {
-        "author": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:05:58Z"
-        },
-        "committer": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:05:58Z"
-        },
-        "message": "chore: refresh language ecosystem updates",
-        "tree": {
-          "sha": "43631415c9546ade35b90f12fb41ab46ab5201b1",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/43631415c9546ade35b90f12fb41ab46ab5201b1"
-        },
-        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-        "comment_count": 0,
-        "verification": {
-          "verified": false,
-          "reason": "unsigned",
-          "signature": null,
-          "payload": null,
-          "verified_at": null
-        }
-      },
-      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/d9c8b9efbd012d3a88825ad0510e045d989f26e3",
-      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/d9c8b9efbd012d3a88825ad0510e045d989f26e3/comments",
-      "author": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "committer": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "parents": [
-        {
-          "sha": "541f94a101486559e6398122cc2518fa55a3b12a",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/541f94a101486559e6398122cc2518fa55a3b12a",
-          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/541f94a101486559e6398122cc2518fa55a3b12a"
-        }
-      ]
-    },
-    {
-      "sha": "541f94a101486559e6398122cc2518fa55a3b12a",
-      "node_id": "C_kwDOBsRANNoAKDU0MWY5NGExMDE0ODY1NTllNjM5ODEyMmNjMjUxOGZhNTVhM2IxMmE",
-      "commit": {
-        "author": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:00:29Z"
-        },
-        "committer": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T18:00:29Z"
-        },
-        "message": "chore: refresh AI frontier updates",
-        "tree": {
-          "sha": "bc9b2eb0194fe05f08976d14d1e3b4e072c131f7",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/bc9b2eb0194fe05f08976d14d1e3b4e072c131f7"
-        },
-        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/541f94a101486559e6398122cc2518fa55a3b12a",
-        "comment_count": 0,
-        "verification": {
-          "verified": false,
-          "reason": "unsigned",
-          "signature": null,
-          "payload": null,
-          "verified_at": null
-        }
-      },
-      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/541f94a101486559e6398122cc2518fa55a3b12a",
-      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/541f94a101486559e6398122cc2518fa55a3b12a",
-      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/541f94a101486559e6398122cc2518fa55a3b12a/comments",
-      "author": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "committer": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "parents": [
-        {
-          "sha": "da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/da079570f4d68c9fec0d2db6fec26bb0662d76a9"
-        }
-      ]
-    },
-    {
-      "sha": "da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-      "node_id": "C_kwDOBsRANNoAKGRhMDc5NTcwZjRkNjhjOWZlYzBkMmRiNmZlYzI2YmIwNjYyZDc2YTk",
-      "commit": {
-        "author": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T09:24:08Z"
-        },
-        "committer": {
-          "name": "github-actions[bot]",
-          "email": "41898282+github-actions[bot]@users.noreply.github.com",
-          "date": "2026-11-19T09:24:08Z"
-        },
-        "message": "chore: refresh GitHub activity data",
-        "tree": {
-          "sha": "0b86691a548ece4864cb9ac8052c815865fef86c",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/trees/0b86691a548ece4864cb9ac8052c815865fef86c"
-        },
-        "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/git/commits/da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-        "comment_count": 0,
-        "verification": {
-          "verified": false,
-          "reason": "unsigned",
-          "signature": null,
-          "payload": null,
-          "verified_at": null
-        }
-      },
-      "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-      "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/da079570f4d68c9fec0d2db6fec26bb0662d76a9",
-      "comments_url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/da079570f4d68c9fec0d2db6fec26bb0662d76a9/comments",
-      "author": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "committer": {
-        "login": "github-actions[bot]",
-        "id": 41898282,
-        "node_id": "MDM6Qm90NDE4OTgyODI=",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-        "html_url": "https://github.com/apps/github-actions",
-        "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-        "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-        "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-        "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-        "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-        "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-        "type": "Bot",
-        "user_view_type": "public",
-        "site_admin": false
-      },
-      "parents": [
-        {
-          "sha": "7729d8fe85ed8e7d77f0701582d77006334810e6",
-          "url": "https://api.github.com/repos/changhexuefei/changhexuefei.github.io/commits/7729d8fe85ed8e7d77f0701582d77006334810e6",
-          "html_url": "https://github.com/changhexuefei/changhexuefei.github.io/commit/7729d8fe85ed8e7d77f0701582d77006334810e6"
         }
       ]
     }
