@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-02T09:15:10.172246+00:00",
+  "updated_at": "2026-12-03T11:51:22.104353+00:00",
   "items": [
     {
       "key": "kotlin",
       "name": "Kotlin",
-      "version": "v2.5.0-RC2",
-      "title": "Kotlin 2.5.0-RC2",
-      "summary": "## Changelog\r \r ### Backend. Wasm\r \r - [`KT-91749`](https://youtrack.jetbrains.com/issue/KT-91749) Kotlin/Wasm: cos is ~47% slower in 2.5.0-RC than in 2.4.21\r \r ### Compiler\r \r - [`KT-91549`](https://youtrack.jetbrains.c",
-      "date": "2026-11-25T10:43:53Z",
-      "url": "https://github.com/JetBrains/kotlin/releases/tag/v2.5.0-RC2",
+      "version": "v2.5.0",
+      "title": "Kotlin 2.5.0",
+      "summary": "## Changelog\r \r ### Updated vulnerable third-party dependencies:\r * baseline-browser-mapping: 2.10.0 -> 2.11.27\r * browserslist: 4.28.1 -> 4.29.3\r * brace-expansion: 1.1.12 -> 1.1.18\r * brace-expansion: 2.0.2 -> 2.1.4\r *",
+      "date": "2026-12-02T11:33:06Z",
+      "url": "https://github.com/JetBrains/kotlin/releases/tag/v2.5.0",
       "home": "https://kotlinlang.org/"
     },
     {
