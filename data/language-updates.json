@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:01:31.125985+00:00",
+  "updated_at": "2026-12-15T23:34:05.177269+00:00",
   "items": [
     {
       "key": "kotlin",
@@ -24,8 +24,8 @@
     {
       "key": "python",
       "name": "Python",
-      "version": "v3.16.0a2",
-      "title": "CPython v3.16.0a2",
+      "version": "v3.16.0a3",
+      "title": "CPython v3.16.0a3",
       "summary": "官方版本标签已更新，点击查看最新代码与版本信息。",
       "date": null,
       "url": "https://github.com/python/cpython/tags",
