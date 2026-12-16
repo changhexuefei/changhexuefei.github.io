@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:23:58.835721+00:00",
+  "updated_at": "2026-12-16T21:52:31.416247+00:00",
   "featured": {
     "title": "World Labs team Atlas: Releasing our next generation world model Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.",
     "summary": "World Labs 官方研究与产品动态，聚焦空间智能和可交互世界模型。",
@@ -9,6 +9,14 @@
     "home": "https://www.worldlabs.ai/blog"
   },
   "items": [
+    {
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "date": "2026-12-16T17:00:00Z",
+      "source": "NVIDIA AI",
+      "home": "https://developer.nvidia.com/blog/"
+    },
     {
       "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
       "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
@@ -64,14 +72,6 @@
       "date": "2026-12-10T17:00:00Z",
       "source": "NVIDIA AI",
       "home": "https://developer.nvidia.com/blog/"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "source": "OpenAI",
-      "home": "https://openai.com/news/"
     }
   ],
   "sources": [
