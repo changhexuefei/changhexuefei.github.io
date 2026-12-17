@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:46:28.934957+00:00",
+  "updated_at": "2026-12-17T19:29:00.848327+00:00",
   "items": [
     {
       "key": "kotlin",
@@ -14,8 +14,8 @@
     {
       "key": "java",
       "name": "Java",
-      "version": "jdk-29+2",
-      "title": "OpenJDK jdk-29+2",
+      "version": "jdk-29+3",
+      "title": "OpenJDK jdk-29+3",
       "summary": "官方版本标签已更新，点击查看最新代码与版本信息。",
       "date": null,
       "url": "https://github.com/openjdk/jdk/tags",
