@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T08:31:19.399549+00:00",
+  "updated_at": "2026-12-21T18:41:26.707063+00:00",
   "featured": {
-    "title": "World Labs team Atlas: Releasing our next generation world model Generate and reconstruct worlds and bring creations into your own workflows with our tools and developer APIs.",
+    "title": "World Labs team Martel: A Persistent 3D World Generator Martel generates persistent 3D worlds from a single image and represents them as 3D Gaussian splats or textured meshes.",
     "summary": "World Labs 官方研究与产品动态，聚焦空间智能和可交互世界模型。",
-    "url": "https://www.worldlabs.ai/atlas",
+    "url": "https://www.worldlabs.ai/blog/martel",
     "date": "",
     "source": "World Labs · Fei-Fei Li",
     "home": "https://www.worldlabs.ai/blog"
