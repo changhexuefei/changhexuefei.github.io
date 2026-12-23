@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:26:31.454507+00:00",
+  "updated_at": "2026-12-23T15:56:43.507382+00:00",
   "featured": {
     "title": "World Labs team Martel: A Persistent 3D World Generator Martel generates persistent 3D worlds from a single image and represents them as 3D Gaussian splats or textured meshes.",
     "summary": "World Labs 官方研究与产品动态，聚焦空间智能和可交互世界模型。",
@@ -16,14 +16,6 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "source": "OpenAI",
       "home": "https://openai.com/news/"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "Tue, 22 Dec 2026 14:02:46 +0000",
-      "source": "Google DeepMind",
-      "home": "https://deepmind.google/blog/"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -72,6 +64,14 @@
       "date": "2026-12-15T16:00:00Z",
       "source": "NVIDIA AI",
       "home": "https://developer.nvidia.com/blog/"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "source": "OpenAI",
+      "home": "https://openai.com/news/"
     }
   ],
   "sources": [
